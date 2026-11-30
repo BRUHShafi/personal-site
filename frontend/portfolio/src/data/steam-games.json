@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:59:12.086Z",
+  "generatedAt": "2026-11-30T16:38:42.966Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 198,
   "games": {
@@ -253,7 +253,7 @@
       "appid": 3590,
       "name": "Plants vs. Zombies: Game of the Year",
       "playtimeMinutes": 2294,
-      "playtime2WeeksMinutes": 1,
+      "playtime2WeeksMinutes": 0,
       "lastPlayed": 1794781327,
       "developer": "PopCap Games, Inc.",
       "genres": [
