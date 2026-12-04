@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:41:03.976Z",
+  "generatedAt": "2026-12-04T05:46:47.899Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 198,
   "games": {
@@ -837,9 +837,9 @@
     "286690": {
       "appid": 286690,
       "name": "Metro 2033 Redux",
-      "playtimeMinutes": 466,
-      "playtime2WeeksMinutes": 147,
-      "lastPlayed": 1795726174,
+      "playtimeMinutes": 496,
+      "playtime2WeeksMinutes": 93,
+      "lastPlayed": 1796361467,
       "developer": "4A Games",
       "genres": [
         "Action"
