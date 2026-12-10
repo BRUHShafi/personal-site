@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:44:00.053Z",
+  "generatedAt": "2026-12-10T20:38:23.690Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 198,
   "games": {
@@ -838,7 +838,7 @@
       "appid": 286690,
       "name": "Metro 2033 Redux",
       "playtimeMinutes": 1118,
-      "playtime2WeeksMinutes": 715,
+      "playtime2WeeksMinutes": 663,
       "lastPlayed": 1796526853,
       "developer": "4A Games",
       "genres": [
@@ -1100,9 +1100,9 @@
     "359550": {
       "appid": 359550,
       "name": "Tom Clancy's Rainbow Six Siege",
-      "playtimeMinutes": 2378,
-      "playtime2WeeksMinutes": 133,
-      "lastPlayed": 1796794602,
+      "playtimeMinutes": 2506,
+      "playtime2WeeksMinutes": 261,
+      "lastPlayed": 1796878981,
       "developer": "Ubisoft Montreal",
       "genres": [
         "Action",
