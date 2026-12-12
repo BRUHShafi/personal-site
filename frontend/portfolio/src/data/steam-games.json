@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:44:55.653Z",
+  "generatedAt": "2026-12-12T20:28:22.299Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 198,
   "games": {
@@ -252,9 +252,9 @@
     "3590": {
       "appid": 3590,
       "name": "Plants vs. Zombies: Game of the Year",
-      "playtimeMinutes": 2294,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayed": 1794781327,
+      "playtimeMinutes": 2295,
+      "playtime2WeeksMinutes": 1,
+      "lastPlayed": 1797028218,
       "developer": "PopCap Games, Inc.",
       "genres": [
         "Strategy"
@@ -859,9 +859,9 @@
     "287450": {
       "appid": 287450,
       "name": "Rise of Nations: Extended Edition",
-      "playtimeMinutes": 479,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayed": 1779121658,
+      "playtimeMinutes": 480,
+      "playtime2WeeksMinutes": 1,
+      "lastPlayed": 1797028319,
       "developer": "SkyBox Labs",
       "genres": [
         "Simulation",
