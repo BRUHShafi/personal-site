@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:01:24.119Z",
+  "generatedAt": "2026-12-24T12:10:45.148Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 198,
   "games": {
@@ -1101,7 +1101,7 @@
       "appid": 359550,
       "name": "Tom Clancy's Rainbow Six Siege",
       "playtimeMinutes": 2506,
-      "playtime2WeeksMinutes": 127,
+      "playtime2WeeksMinutes": 0,
       "lastPlayed": 1796878981,
       "developer": "Ubisoft Montreal",
       "genres": [
@@ -1301,7 +1301,7 @@
       "appid": 431960,
       "name": "Wallpaper Engine",
       "playtimeMinutes": 9324,
-      "playtime2WeeksMinutes": 1,
+      "playtime2WeeksMinutes": 0,
       "lastPlayed": 1796820540,
       "developer": "Wallpaper Engine Team",
       "genres": [
