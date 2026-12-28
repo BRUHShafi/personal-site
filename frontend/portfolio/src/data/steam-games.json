@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T11:37:48.153Z",
+  "generatedAt": "2026-12-28T13:57:27.452Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
-  "gameCount": 198,
+  "gameCount": 199,
   "games": {
     "10": {
       "appid": 10,
@@ -1426,6 +1426,20 @@
       "developer": "Bethesda Game Studios",
       "genres": [
         "RPG"
+      ]
+    },
+    "527230": {
+      "appid": 527230,
+      "name": "For The King",
+      "playtimeMinutes": 26,
+      "playtime2WeeksMinutes": 26,
+      "lastPlayed": 1798457537,
+      "developer": "IronOak Games",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Strategy"
       ]
     },
     "537800": {
