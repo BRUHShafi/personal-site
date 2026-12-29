@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:57:27.452Z",
+  "generatedAt": "2026-12-29T13:21:05.655Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 199,
   "games": {
@@ -773,9 +773,9 @@
     "268910": {
       "appid": 268910,
       "name": "Cuphead",
-      "playtimeMinutes": 786,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayed": 1793559638,
+      "playtimeMinutes": 792,
+      "playtime2WeeksMinutes": 6,
+      "lastPlayed": 1798512582,
       "developer": "Studio MDHR Entertainment Inc.",
       "genres": [
         "Action",
@@ -2223,9 +2223,9 @@
     "1903340": {
       "appid": 1903340,
       "name": "Clair Obscur: Expedition 33",
-      "playtimeMinutes": 3614,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayed": 1776640342,
+      "playtimeMinutes": 3708,
+      "playtime2WeeksMinutes": 94,
+      "lastPlayed": 1798507769,
       "developer": "Sandfall Interactive",
       "genres": [
         "Action",
