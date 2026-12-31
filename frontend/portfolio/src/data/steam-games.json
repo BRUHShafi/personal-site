@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:36:18.504Z",
+  "generatedAt": "2026-12-31T12:54:13.265Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 199,
   "games": {
@@ -510,9 +510,9 @@
     "208650": {
       "appid": 208650,
       "name": "Batman™: Arkham Knight",
-      "playtimeMinutes": 1769,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayed": 1789949772,
+      "playtimeMinutes": 1815,
+      "playtime2WeeksMinutes": 46,
+      "lastPlayed": 1798642539,
       "developer": "Rocksteady Studios",
       "genres": [
         "Action",
