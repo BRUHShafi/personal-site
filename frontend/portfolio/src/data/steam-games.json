@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:26:59.307Z",
+  "generatedAt": "2027-01-02T11:58:33.245Z",
   "profileUrl": "https://steamcommunity.com/profiles/76561198411489517",
   "gameCount": 199,
   "games": {
@@ -1300,9 +1300,9 @@
     "431960": {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtimeMinutes": 9324,
-      "playtime2WeeksMinutes": 0,
-      "lastPlayed": 1796820540,
+      "playtimeMinutes": 9327,
+      "playtime2WeeksMinutes": 3,
+      "lastPlayed": 1798863104,
       "developer": "Wallpaper Engine Team",
       "genres": [
         "Casual",
